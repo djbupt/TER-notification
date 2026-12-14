@@ -1,0 +1,36 @@
+{
+  "salesforce": {
+    "report_id": "00ODo000001xbQoMAI",
+    "report_url": "https://dellservices.lightning.force.com/lightning/r/Report/00ODo000001xbQoMAI/view?queryScope=userFolders"
+  },
+  "china_queues": [
+    "AP.DB.HES.DPD.ZH.BLND.NWR",
+    "AP.DB.HES.ZH.BLND.AVAMR",
+    "AP.DB.TSB.ENT.OM.ZH.BLND.VXR",
+    "AP.DB.HES.ZH.BLND.PUSH.VXR"
+  ],
+  "china_countries": ["CN", "HK", "TW", "MO", "China", "Hong Kong", "Taiwan", "Macao"],
+  "filter_keywords": ["CN", "Chinese", "CHINESE", "GC only"],
+  "notification": {
+    "email_to": "janejing.deng@dellteam.com",
+    "email_subject_prefix": "Salesforce China Cases Alert [v2.1]",
+    "teams_webhooks": {
+      "nwr": "",
+      "avamar": "",
+      "vxr": "",
+      "test": "https://default945c199a83a24e809f8c5a91be5752.dd.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/06/workflows/f4c7d4660fd54211ae7ce26ee283956e/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=_OH4uAIvqjgER-UxL-n3pHr8hMm6VyOIyEHOopWqaLM"
+    },
+    "enable_email": true,
+    "enable_teams": true
+  },
+  "orchestrator": {
+    "interval_minutes": 5,
+    "log_file": "logs/orchestrator.log"
+  },
+  "paths": {
+    "auth_config": "salesforce_auth.json",
+    "known_cases": "known_cases.json",
+    "output_data": "salesforce_cases.json",
+    "logs_dir": "logs"
+  }
+}

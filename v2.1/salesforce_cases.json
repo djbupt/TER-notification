@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-15T06:40:52.332838",
+  "total_cases": 1,
+  "cases": [
+    {
+      "case_number": "235349848",
+      "product_name": "NetWorker",
+      "status": "In Progress",
+      "priority": "Medium",
+      "origin": "Phone",
+      "subject": "[Chinese Support Only]backup Space 98%",
+      "created_date": "2026-12-14T10:58:15Z",
+      "milestone_name": "Timely Engagement Rate",
+      "ter_target_time": "2026-12-15T04:00:16Z",
+      "completion_date": null,
+      "is_violated": false,
+      "dse_enabled": false,
+      "owner": "AP.DB.HES.DPD.ZH.BLND.NWR",
+      "country_code": "China",
+      "support_country": "Unrestricted",
+      "filter_reason": [
+        "China queue",
+        "China keyword in title"
+      ]
+    }
+  ]
+}

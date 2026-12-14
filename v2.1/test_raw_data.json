@@ -1,0 +1,2006 @@
+{
+  "actions": [
+    {
+      "id": "4524;a",
+      "state": "SUCCESS",
+      "returnValue": {
+        "attributes": {
+          "describeUrl": "/services/data/v68.0/analytics/reports/00ODo000001xbQoMAI/describe",
+          "instancesUrl": "/services/data/v68.0/analytics/reports/00ODo000001xbQoMAI/instances",
+          "reportId": "00ODo000001xbQoMAI",
+          "reportName": "GC TER report for Avamar/IDPA/NW/VXR",
+          "type": "Report"
+        },
+        "allData": true,
+        "factMap": {
+          "T!T": {
+            "aggregates": [
+              {
+                "label": "0",
+                "value": 0.0
+              },
+              {
+                "label": "1",
+                "value": 1
+              }
+            ],
+            "rows": [
+              {
+                "dataCells": [
+                  {
+                    "label": "235273737",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "500Do00000mc6oNIAQ"
+                  },
+                  {
+                    "escapedLabel": "NetWorker",
+                    "label": "NetWorker",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "NetWorker"
+                  },
+                  {
+                    "label": "In Progress",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "In Progress"
+                  },
+                  {
+                    "label": "Medium",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "Medium"
+                  },
+                  {
+                    "label": "Phone",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "Phone"
+                  },
+                  {
+                    "label": "[Chinese Only] fs restore issue",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": "500Do00000mc6oNIAQ"
+                  },
+                  {
+                    "label": "12/11/2026, 4:33 PM",
+                    "value": "2026-12-11T08:33:51Z"
+                  },
+                  {
+                    "label": "Timely Engagement Rate",
+                    "value": "Timely Engagement Rate"
+                  },
+                  {
+                    "label": "12/14/2026, 12:33 PM",
+                    "value": "2026-12-14T04:33:52Z"
+                  },
+                  {
+                    "label": "-",
+                    "value": null
+                  },
+                  {
+                    "label": "false",
+                    "value": false
+                  },
+                  {
+                    "label": "false",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": false
+                  },
+                  {
+                    "label": "AP.DB.HES.DPD.ZH.BLND.NWR",
+                    "value": "00G2R000004TwrkUAC"
+                  },
+                  {
+                    "label": "-",
+                    "value": null
+                  },
+                  {
+                    "escapedLabel": "",
+                    "label": "",
+                    "recordId": "500Do00000mc6oNIAQ",
+                    "recordTypeId": "0120b000000UeXhAAK",
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "groupingsAcross": {
+          "groupings": []
+        },
+        "groupingsDown": {
+          "groupings": []
+        },
+        "hasDetailRows": true,
+        "hasExceededTabularRowLimit": false,
+        "picklistColors": {},
+        "reportExtendedMetadata": {
+          "aggregateColumnInfo": {
+            "RowCount": {
+              "dataType": "int",
+              "label": "Record Count"
+            },
+            "s!IS_VIOLATED": {
+              "dataType": "int",
+              "label": "Sum of Violation"
+            }
+          },
+          "availableDashboardSettings": null,
+          "detailColumnInfo": {
+            "CASE_NUMBER": {
+              "dataType": "string",
+              "entityColumnName": "Case.CaseNumber",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "CaseNumber",
+                "lookupEntityName": "Case"
+              },
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.CaseNumber",
+              "inactiveFilterValues": [],
+              "isLookup": true,
+              "label": "Case",
+              "uniqueCountable": true
+            },
+            "Case.Product_Name__c": {
+              "dataType": "string",
+              "entityColumnName": "Case.Product_Name__c",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Product_Name__c"
+              },
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Product_Name__c",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Product Name",
+              "uniqueCountable": true
+            },
+            "STATUS": {
+              "dataType": "picklist",
+              "entityColumnName": "Case.Status",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Status"
+              },
+              "filterValues": [
+                {
+                  "apiName": "Not Assigned",
+                  "label": "Not Assigned",
+                  "name": "Not Assigned"
+                },
+                {
+                  "apiName": "In Progress",
+                  "label": "In Progress",
+                  "name": "In Progress"
+                },
+                {
+                  "apiName": "Resolved",
+                  "label": "Relief Provided",
+                  "name": "Relief Provided"
+                },
+                {
+                  "apiName": "Completed",
+                  "label": "Completed",
+                  "name": "Completed"
+                },
+                {
+                  "apiName": "Closed",
+                  "label": "Closed",
+                  "name": "Closed"
+                },
+                {
+                  "apiName": "Re-Open",
+                  "label": "Re-Open",
+                  "name": "Re-Open"
+                },
+                {
+                  "apiName": "Unassigned",
+                  "label": "Unassigned",
+                  "name": "Unassigned"
+                },
+                {
+                  "apiName": "Rework",
+                  "label": "Rework",
+                  "name": "Rework"
+                },
+                {
+                  "apiName": "Rejected",
+                  "label": "Rejected",
+                  "name": "Rejected"
+                },
+                {
+                  "apiName": "Resolved1",
+                  "label": "Resolved",
+                  "name": "Resolved"
+                },
+                {
+                  "apiName": "Cancelled",
+                  "label": "Cancelled",
+                  "name": "Cancelled"
+                },
+                {
+                  "apiName": "Open",
+                  "label": "Open",
+                  "name": "Open"
+                }
+              ],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Status",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Status",
+              "uniqueCountable": true
+            },
+            "PRIORITY": {
+              "dataType": "picklist",
+              "entityColumnName": "Case.Priority",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Priority"
+              },
+              "filterValues": [
+                {
+                  "apiName": "Critical",
+                  "label": "Critical",
+                  "name": "Critical"
+                },
+                {
+                  "apiName": "High",
+                  "label": "High",
+                  "name": "High"
+                },
+                {
+                  "apiName": "Medium",
+                  "label": "Medium",
+                  "name": "Medium"
+                },
+                {
+                  "apiName": "Low",
+                  "label": "Low",
+                  "name": "Low"
+                }
+              ],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Priority",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Case Priority",
+              "uniqueCountable": true
+            },
+            "ORIGIN": {
+              "dataType": "picklist",
+              "entityColumnName": "Case.Origin",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Origin"
+              },
+              "filterValues": [
+                {
+                  "apiName": "Email",
+                  "label": "Email",
+                  "name": "Email"
+                },
+                {
+                  "apiName": "Phone",
+                  "label": "Phone",
+                  "name": "Phone"
+                },
+                {
+                  "apiName": "Web",
+                  "label": "Web",
+                  "name": "Web"
+                },
+                {
+                  "apiName": "Chat",
+                  "label": "Chat",
+                  "name": "Chat"
+                },
+                {
+                  "apiName": "Internal",
+                  "label": "Internal",
+                  "name": "Internal"
+                },
+                {
+                  "apiName": "ChatBot",
+                  "label": "ChatBot",
+                  "name": "ChatBot"
+                },
+                {
+                  "apiName": "ConnectHome",
+                  "label": "ConnectHome",
+                  "name": "ConnectHome"
+                },
+                {
+                  "apiName": "Social",
+                  "label": "Social",
+                  "name": "Social"
+                },
+                {
+                  "apiName": "Code Red/Incident Summary",
+                  "label": "Code Red/Incident Summary",
+                  "name": "Code Red/Incident Summary"
+                },
+                {
+                  "apiName": "Executive Request",
+                  "label": "Executive Request",
+                  "name": "Executive Request"
+                },
+                {
+                  "apiName": "Help a Customer",
+                  "label": "Help a Customer",
+                  "name": "Help a Customer"
+                },
+                {
+                  "apiName": "Instant Message",
+                  "label": "Instant Message",
+                  "name": "Instant Message"
+                },
+                {
+                  "apiName": "Lightning",
+                  "label": "Lightning",
+                  "name": "Lightning"
+                },
+                {
+                  "apiName": "VAS",
+                  "label": "VAS",
+                  "name": "VAS"
+                }
+              ],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Origin",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Case Origin",
+              "uniqueCountable": true
+            },
+            "SUBJECT": {
+              "dataType": "string",
+              "entityColumnName": "Case.Subject",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Subject",
+                "lookupEntityName": "Case"
+              },
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Subject",
+              "inactiveFilterValues": [],
+              "isLookup": true,
+              "label": "Case Title",
+              "uniqueCountable": true
+            },
+            "CREATED_DATE": {
+              "dataType": "datetime",
+              "entityColumnName": "Case.CreatedDate",
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.CreatedDate",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Date/Time Opened",
+              "uniqueCountable": true
+            },
+            "MT.NAME": {
+              "dataType": "string",
+              "entityColumnName": "MilestoneType.Name",
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.CaseMilestone.Milestone.MilestoneType.Name",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Milestone",
+              "uniqueCountable": true
+            },
+            "CM.TARGET_DATE": {
+              "dataType": "datetime",
+              "entityColumnName": "CaseMilestone.TargetDate",
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.CaseMilestone.TargetDate",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Target Date",
+              "uniqueCountable": true
+            },
+            "CM.COMPLETION_DATE": {
+              "dataType": "datetime",
+              "entityColumnName": "CaseMilestone.CompletionDate",
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.CaseMilestone.CompletionDate",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Completion Date",
+              "uniqueCountable": true
+            },
+            "IS_VIOLATED": {
+              "dataType": "boolean",
+              "filterValues": [
+                {
+                  "apiName": "True",
+                  "label": "True",
+                  "name": "True"
+                },
+                {
+                  "apiName": "False",
+                  "label": "False",
+                  "name": "False"
+                }
+              ],
+              "filterable": true,
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Violation",
+              "uniqueCountable": true
+            },
+            "Case.DSE_Enabled__c": {
+              "dataType": "boolean",
+              "entityColumnName": "Case.DSE_Enabled__c",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "DSE_Enabled__c"
+              },
+              "filterValues": [
+                {
+                  "apiName": "True",
+                  "label": "True",
+                  "name": "True"
+                },
+                {
+                  "apiName": "False",
+                  "label": "False",
+                  "name": "False"
+                }
+              ],
+              "filterable": true,
+              "fullyQualifiedName": "Case.DSE_Enabled__c",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "DSE Enabled",
+              "uniqueCountable": true
+            },
+            "OWNER": {
+              "dataType": "string",
+              "entityColumnName": "Owner.Name",
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Owner.Name",
+              "inactiveFilterValues": [],
+              "isLookup": true,
+              "label": "Case Owner",
+              "uniqueCountable": true
+            },
+            "ACCOUNT.COUNTRY_CODE": {
+              "dataType": "picklist",
+              "entityColumnName": "Account.BillingAddress",
+              "filterValues": [
+                {
+                  "apiName": "AF",
+                  "label": "Afghanistan",
+                  "name": "AF"
+                },
+                {
+                  "apiName": "AX",
+                  "label": "Aland Islands",
+                  "name": "AX"
+                },
+                {
+                  "apiName": "AL",
+                  "label": "Albania",
+                  "name": "AL"
+                },
+                {
+                  "apiName": "DZ",
+                  "label": "Algeria",
+                  "name": "DZ"
+                },
+                {
+                  "apiName": "AS",
+                  "label": "American Samoa",
+                  "name": "AS"
+                },
+                {
+                  "apiName": "AD",
+                  "label": "Andorra",
+                  "name": "AD"
+                },
+                {
+                  "apiName": "AO",
+                  "label": "Angola",
+                  "name": "AO"
+                },
+                {
+                  "apiName": "AI",
+                  "label": "Anguilla",
+                  "name": "AI"
+                },
+                {
+                  "apiName": "AQ",
+                  "label": "Antarctica",
+                  "name": "AQ"
+                },
+                {
+                  "apiName": "AG",
+                  "label": "Antigua & Barbuda",
+                  "name": "AG"
+                },
+                {
+                  "apiName": "AR",
+                  "label": "Argentina",
+                  "name": "AR"
+                },
+                {
+                  "apiName": "AM",
+                  "label": "Armenia",
+                  "name": "AM"
+                },
+                {
+                  "apiName": "AW",
+                  "label": "Aruba",
+                  "name": "AW"
+                },
+                {
+                  "apiName": "AU",
+                  "label": "Australia",
+                  "name": "AU"
+                },
+                {
+                  "apiName": "AT",
+                  "label": "Austria",
+                  "name": "AT"
+                },
+                {
+                  "apiName": "AZ",
+                  "label": "Azerbaijan",
+                  "name": "AZ"
+                },
+                {
+                  "apiName": "BS",
+                  "label": "Bahamas",
+                  "name": "BS"
+                },
+                {
+                  "apiName": "BH",
+                  "label": "Bahrain",
+                  "name": "BH"
+                },
+                {
+                  "apiName": "BD",
+                  "label": "Bangladesh",
+                  "name": "BD"
+                },
+                {
+                  "apiName": "BB",
+                  "label": "Barbados",
+                  "name": "BB"
+                },
+                {
+                  "apiName": "BY",
+                  "label": "Belarus",
+                  "name": "BY"
+                },
+                {
+                  "apiName": "BE",
+                  "label": "Belgium",
+                  "name": "BE"
+                },
+                {
+                  "apiName": "BZ",
+                  "label": "Belize",
+                  "name": "BZ"
+                },
+                {
+                  "apiName": "BJ",
+                  "label": "Benin",
+                  "name": "BJ"
+                },
+                {
+                  "apiName": "BM",
+                  "label": "Bermuda",
+                  "name": "BM"
+                },
+                {
+                  "apiName": "BT",
+                  "label": "Bhutan",
+                  "name": "BT"
+                },
+                {
+                  "apiName": "BO",
+                  "label": "Bolivia",
+                  "name": "BO"
+                },
+                {
+                  "apiName": "BQ",
+                  "label": "Bonaire",
+                  "name": "BQ"
+                },
+                {
+                  "apiName": "BA",
+                  "label": "Bosnia and Herzegovina",
+                  "name": "BA"
+                },
+                {
+                  "apiName": "BW",
+                  "label": "Botswana",
+                  "name": "BW"
+                },
+                {
+                  "apiName": "BV",
+                  "label": "Bouvet Island",
+                  "name": "BV"
+                },
+                {
+                  "apiName": "BR",
+                  "label": "Brazil",
+                  "name": "BR"
+                },
+                {
+                  "apiName": "IO",
+                  "label": "British Indian Ocean Territory",
+                  "name": "IO"
+                },
+                {
+                  "apiName": "VG",
+                  "label": "British Virgin Islands",
+                  "name": "VG"
+                },
+                {
+                  "apiName": "BN",
+                  "label": "Brunei",
+                  "name": "BN"
+                },
+                {
+                  "apiName": "BG",
+                  "label": "Bulgaria",
+                  "name": "BG"
+                },
+                {
+                  "apiName": "BF",
+                  "label": "Burkina Faso",
+                  "name": "BF"
+                },
+                {
+                  "apiName": "BI",
+                  "label": "Burundi",
+                  "name": "BI"
+                },
+                {
+                  "apiName": "KH",
+                  "label": "Cambodia",
+                  "name": "KH"
+                },
+                {
+                  "apiName": "CM",
+                  "label": "Cameroon",
+                  "name": "CM"
+                },
+                {
+                  "apiName": "CA",
+                  "label": "Canada",
+                  "name": "CA"
+                },
+                {
+                  "apiName": "CV",
+                  "label": "Cape Verde",
+                  "name": "CV"
+                },
+                {
+                  "apiName": "KY",
+                  "label": "Cayman Islands",
+                  "name": "KY"
+                },
+                {
+                  "apiName": "CF",
+                  "label": "Central African Republic",
+                  "name": "CF"
+                },
+                {
+                  "apiName": "TD",
+                  "label": "Chad",
+                  "name": "TD"
+                },
+                {
+                  "apiName": "CL",
+                  "label": "Chile",
+                  "name": "CL"
+                },
+                {
+                  "apiName": "CN",
+                  "label": "China",
+                  "name": "CN"
+                },
+                {
+                  "apiName": "CX",
+                  "label": "Christmas Island",
+                  "name": "CX"
+                },
+                {
+                  "apiName": "CC",
+                  "label": "Cocos (Keeling) Islands",
+                  "name": "CC"
+                },
+                {
+                  "apiName": "CO",
+                  "label": "Colombia",
+                  "name": "CO"
+                },
+                {
+                  "apiName": "KM",
+                  "label": "Comoros",
+                  "name": "KM"
+                },
+                {
+                  "apiName": "CG",
+                  "label": "Congo",
+                  "name": "CG"
+                },
+                {
+                  "apiName": "CD",
+                  "label": "Congo, the Democratic Republic of the",
+                  "name": "CD"
+                },
+                {
+                  "apiName": "CK",
+                  "label": "Cook Islands",
+                  "name": "CK"
+                },
+                {
+                  "apiName": "CR",
+                  "label": "Costa Rica",
+                  "name": "CR"
+                },
+                {
+                  "apiName": "CI",
+                  "label": "Cote d'Ivoire",
+                  "name": "CI"
+                },
+                {
+                  "apiName": "HR",
+                  "label": "Croatia",
+                  "name": "HR"
+                },
+                {
+                  "apiName": "CU",
+                  "label": "Cuba",
+                  "name": "CU"
+                },
+                {
+                  "apiName": "CW",
+                  "label": "Curacao",
+                  "name": "CW"
+                },
+                {
+                  "apiName": "CY",
+                  "label": "Cyprus",
+                  "name": "CY"
+                },
+                {
+                  "apiName": "CZ",
+                  "label": "Czech Republic",
+                  "name": "CZ"
+                },
+                {
+                  "apiName": "DK",
+                  "label": "Denmark",
+                  "name": "DK"
+                },
+                {
+                  "apiName": "DJ",
+                  "label": "Djibouti",
+                  "name": "DJ"
+                },
+                {
+                  "apiName": "DM",
+                  "label": "Dominica",
+                  "name": "DM"
+                },
+                {
+                  "apiName": "DO",
+                  "label": "Dominican Republic",
+                  "name": "DO"
+                },
+                {
+                  "apiName": "EC",
+                  "label": "Ecuador",
+                  "name": "EC"
+                },
+                {
+                  "apiName": "EG",
+                  "label": "Egypt",
+                  "name": "EG"
+                },
+                {
+                  "apiName": "SV",
+                  "label": "El Salvador",
+                  "name": "SV"
+                },
+                {
+                  "apiName": "GQ",
+                  "label": "Equatorial Guinea",
+                  "name": "GQ"
+                },
+                {
+                  "apiName": "ER",
+                  "label": "Eritrea",
+                  "name": "ER"
+                },
+                {
+                  "apiName": "EE",
+                  "label": "Estonia",
+                  "name": "EE"
+                },
+                {
+                  "apiName": "ET",
+                  "label": "Ethiopia",
+                  "name": "ET"
+                },
+                {
+                  "apiName": "FK",
+                  "label": "Falkland Islands (Malvinas)",
+                  "name": "FK"
+                },
+                {
+                  "apiName": "FO",
+                  "label": "Faroe Islands",
+                  "name": "FO"
+                },
+                {
+                  "apiName": "FJ",
+                  "label": "Fiji",
+                  "name": "FJ"
+                },
+                {
+                  "apiName": "FI",
+                  "label": "Finland",
+                  "name": "FI"
+                },
+                {
+                  "apiName": "FR",
+                  "label": "France",
+                  "name": "FR"
+                },
+                {
+                  "apiName": "GF",
+                  "label": "French Guiana",
+                  "name": "GF"
+                },
+                {
+                  "apiName": "PF",
+                  "label": "French Polynesia",
+                  "name": "PF"
+                },
+                {
+                  "apiName": "TF",
+                  "label": "French Southern Territories",
+                  "name": "TF"
+                },
+                {
+                  "apiName": "GA",
+                  "label": "Gabon",
+                  "name": "GA"
+                },
+                {
+                  "apiName": "GM",
+                  "label": "Gambia",
+                  "name": "GM"
+                },
+                {
+                  "apiName": "GE",
+                  "label": "Georgia",
+                  "name": "GE"
+                },
+                {
+                  "apiName": "DE",
+                  "label": "Germany",
+                  "name": "DE"
+                },
+                {
+                  "apiName": "GH",
+                  "label": "Ghana",
+                  "name": "GH"
+                },
+                {
+                  "apiName": "GI",
+                  "label": "Gibraltar",
+                  "name": "GI"
+                },
+                {
+                  "apiName": "GR",
+                  "label": "Greece",
+                  "name": "GR"
+                },
+                {
+                  "apiName": "GL",
+                  "label": "Greenland",
+                  "name": "GL"
+                },
+                {
+                  "apiName": "GD",
+                  "label": "Grenada",
+                  "name": "GD"
+                },
+                {
+                  "apiName": "GP",
+                  "label": "Guadeloupe",
+                  "name": "GP"
+                },
+                {
+                  "apiName": "GU",
+                  "label": "Guam",
+                  "name": "GU"
+                },
+                {
+                  "apiName": "GT",
+                  "label": "Guatemala",
+                  "name": "GT"
+                },
+                {
+                  "apiName": "GG",
+                  "label": "Guernsey",
+                  "name": "GG"
+                },
+                {
+                  "apiName": "GN",
+                  "label": "Guinea",
+                  "name": "GN"
+                },
+                {
+                  "apiName": "GW",
+                  "label": "Guinea-Bissau",
+                  "name": "GW"
+                },
+                {
+                  "apiName": "GY",
+                  "label": "Guyana",
+                  "name": "GY"
+                },
+                {
+                  "apiName": "HT",
+                  "label": "Haiti",
+                  "name": "HT"
+                },
+                {
+                  "apiName": "HM",
+                  "label": "Heard Island and McDonald Islands",
+                  "name": "HM"
+                },
+                {
+                  "apiName": "VA",
+                  "label": "Holy See (Vatican City State)",
+                  "name": "VA"
+                },
+                {
+                  "apiName": "HN",
+                  "label": "Honduras",
+                  "name": "HN"
+                },
+                {
+                  "apiName": "HK",
+                  "label": "Hong Kong",
+                  "name": "HK"
+                },
+                {
+                  "apiName": "XM",
+                  "label": "Hong Kong (CCC)",
+                  "name": "XM"
+                },
+                {
+                  "apiName": "HU",
+                  "label": "Hungary",
+                  "name": "HU"
+                },
+                {
+                  "apiName": "IS",
+                  "label": "Iceland",
+                  "name": "IS"
+                },
+                {
+                  "apiName": "IN",
+                  "label": "India",
+                  "name": "IN"
+                },
+                {
+                  "apiName": "ID",
+                  "label": "Indonesia",
+                  "name": "ID"
+                },
+                {
+                  "apiName": "IR",
+                  "label": "Iran, Islamic Republic of",
+                  "name": "IR"
+                },
+                {
+                  "apiName": "IQ",
+                  "label": "Iraq",
+                  "name": "IQ"
+                },
+                {
+                  "apiName": "IE",
+                  "label": "Ireland",
+                  "name": "IE"
+                },
+                {
+                  "apiName": "IM",
+                  "label": "Isle of Man",
+                  "name": "IM"
+                },
+                {
+                  "apiName": "IL",
+                  "label": "Israel",
+                  "name": "IL"
+                },
+                {
+                  "apiName": "IT",
+                  "label": "Italy",
+                  "name": "IT"
+                },
+                {
+                  "apiName": "JM",
+                  "label": "Jamaica",
+                  "name": "JM"
+                },
+                {
+                  "apiName": "JP",
+                  "label": "Japan",
+                  "name": "JP"
+                },
+                {
+                  "apiName": "JE",
+                  "label": "Jersey",
+                  "name": "JE"
+                },
+                {
+                  "apiName": "JO",
+                  "label": "Jordan",
+                  "name": "JO"
+                },
+                {
+                  "apiName": "KZ",
+                  "label": "Kazakhstan",
+                  "name": "KZ"
+                },
+                {
+                  "apiName": "KE",
+                  "label": "Kenya",
+                  "name": "KE"
+                },
+                {
+                  "apiName": "KI",
+                  "label": "Kiribati",
+                  "name": "KI"
+                },
+                {
+                  "apiName": "KP",
+                  "label": "Korea, Democratic People's Republic of",
+                  "name": "KP"
+                },
+                {
+                  "apiName": "KR",
+                  "label": "Korea South",
+                  "name": "KR"
+                },
+                {
+                  "apiName": "XK",
+                  "label": "Kosovo",
+                  "name": "XK"
+                },
+                {
+                  "apiName": "KV",
+                  "label": "Kosovo - OCONUS",
+                  "name": "KV"
+                },
+                {
+                  "apiName": "KW",
+                  "label": "Kuwait",
+                  "name": "KW"
+                },
+                {
+                  "apiName": "KG",
+                  "label": "Kyrgyzstan",
+                  "name": "KG"
+                },
+                {
+                  "apiName": "LA",
+                  "label": "Laos",
+                  "name": "LA"
+                },
+                {
+                  "apiName": "LV",
+                  "label": "Latvia",
+                  "name": "LV"
+                },
+                {
+                  "apiName": "LB",
+                  "label": "Lebanon",
+                  "name": "LB"
+                },
+                {
+                  "apiName": "LS",
+                  "label": "Lesotho",
+                  "name": "LS"
+                },
+                {
+                  "apiName": "LR",
+                  "label": "Liberia",
+                  "name": "LR"
+                },
+                {
+                  "apiName": "LY",
+                  "label": "Libyan Arab Jamahiriya",
+                  "name": "LY"
+                },
+                {
+                  "apiName": "LI",
+                  "label": "Liechtenstein",
+                  "name": "LI"
+                },
+                {
+                  "apiName": "LT",
+                  "label": "Lithuania",
+                  "name": "LT"
+                },
+                {
+                  "apiName": "LU",
+                  "label": "Luxembourg",
+                  "name": "LU"
+                },
+                {
+                  "apiName": "MO",
+                  "label": "Macau",
+                  "name": "MO"
+                },
+                {
+                  "apiName": "MK",
+                  "label": "Macedonia",
+                  "name": "MK"
+                },
+                {
+                  "apiName": "MG",
+                  "label": "Madagascar",
+                  "name": "MG"
+                },
+                {
+                  "apiName": "MW",
+                  "label": "Malawi",
+                  "name": "MW"
+                },
+                {
+                  "apiName": "MY",
+                  "label": "Malaysia",
+                  "name": "MY"
+                },
+                {
+                  "apiName": "MV",
+                  "label": "Maldives",
+                  "name": "MV"
+                },
+                {
+                  "apiName": "ML",
+                  "label": "Mali",
+                  "name": "ML"
+                },
+                {
+                  "apiName": "MT",
+                  "label": "Malta",
+                  "name": "MT"
+                },
+                {
+                  "apiName": "MH",
+                  "label": "Marshall Islands",
+                  "name": "MH"
+                },
+                {
+                  "apiName": "MQ",
+                  "label": "Martinique",
+                  "name": "MQ"
+                },
+                {
+                  "apiName": "MR",
+                  "label": "Mauritania",
+                  "name": "MR"
+                },
+                {
+                  "apiName": "MU",
+                  "label": "Mauritius",
+                  "name": "MU"
+                },
+                {
+                  "apiName": "YT",
+                  "label": "Mayotte",
+                  "name": "YT"
+                },
+                {
+                  "apiName": "MX",
+                  "label": "Mexico",
+                  "name": "MX"
+                },
+                {
+                  "apiName": "FM",
+                  "label": "Micronesia (Federated States of)",
+                  "name": "FM"
+                },
+                {
+                  "apiName": "MD",
+                  "label": "Moldova, Republic of",
+                  "name": "MD"
+                },
+                {
+                  "apiName": "MC",
+                  "label": "Monaco",
+                  "name": "MC"
+                },
+                {
+                  "apiName": "MN",
+                  "label": "Mongolia",
+                  "name": "MN"
+                },
+                {
+                  "apiName": "ME",
+                  "label": "Montenegro",
+                  "name": "ME"
+                },
+                {
+                  "apiName": "MS",
+                  "label": "Montserrat",
+                  "name": "MS"
+                },
+                {
+                  "apiName": "MA",
+                  "label": "Morocco",
+                  "name": "MA"
+                },
+                {
+                  "apiName": "MZ",
+                  "label": "Mozambique",
+                  "name": "MZ"
+                },
+                {
+                  "apiName": "MM",
+                  "label": "Myanmar",
+                  "name": "MM"
+                },
+                {
+                  "apiName": "NA",
+                  "label": "Namibia",
+                  "name": "NA"
+                },
+                {
+                  "apiName": "NR",
+                  "label": "Nauru",
+                  "name": "NR"
+                },
+                {
+                  "apiName": "NP",
+                  "label": "Nepal",
+                  "name": "NP"
+                },
+                {
+                  "apiName": "NL",
+                  "label": "Netherlands",
+                  "name": "NL"
+                },
+                {
+                  "apiName": "AN",
+                  "label": "Netherlands Antilles",
+                  "name": "AN"
+                },
+                {
+                  "apiName": "NC",
+                  "label": "New Caledonia",
+                  "name": "NC"
+                },
+                {
+                  "apiName": "NZ",
+                  "label": "New Zealand",
+                  "name": "NZ"
+                },
+                {
+                  "apiName": "NI",
+                  "label": "Nicaragua",
+                  "name": "NI"
+                },
+                {
+                  "apiName": "NE",
+                  "label": "Niger",
+                  "name": "NE"
+                },
+                {
+                  "apiName": "NG",
+                  "label": "Nigeria",
+                  "name": "NG"
+                },
+                {
+                  "apiName": "NU",
+                  "label": "Niue",
+                  "name": "NU"
+                },
+                {
+                  "apiName": "NF",
+                  "label": "Norfolk Island",
+                  "name": "NF"
+                },
+                {
+                  "apiName": "MP",
+                  "label": "North Marianas",
+                  "name": "MP"
+                },
+                {
+                  "apiName": "NO",
+                  "label": "Norway",
+                  "name": "NO"
+                },
+                {
+                  "apiName": "OM",
+                  "label": "Oman",
+                  "name": "OM"
+                },
+                {
+                  "apiName": "PK",
+                  "label": "Pakistan",
+                  "name": "PK"
+                },
+                {
+                  "apiName": "PW",
+                  "label": "Palau",
+                  "name": "PW"
+                },
+                {
+                  "apiName": "PS",
+                  "label": "Palestinian Territory, Occupied",
+                  "name": "PS"
+                },
+                {
+                  "apiName": "PA",
+                  "label": "Panama",
+                  "name": "PA"
+                },
+                {
+                  "apiName": "PG",
+                  "label": "Papua New Guinea",
+                  "name": "PG"
+                },
+                {
+                  "apiName": "PY",
+                  "label": "Paraguay",
+                  "name": "PY"
+                },
+                {
+                  "apiName": "PE",
+                  "label": "Peru",
+                  "name": "PE"
+                },
+                {
+                  "apiName": "PH",
+                  "label": "Philippines",
+                  "name": "PH"
+                },
+                {
+                  "apiName": "PN",
+                  "label": "Pitcairn",
+                  "name": "PN"
+                },
+                {
+                  "apiName": "PL",
+                  "label": "Poland",
+                  "name": "PL"
+                },
+                {
+                  "apiName": "PT",
+                  "label": "Portugal",
+                  "name": "PT"
+                },
+                {
+                  "apiName": "PR",
+                  "label": "Puerto Rico",
+                  "name": "PR"
+                },
+                {
+                  "apiName": "QA",
+                  "label": "Qatar",
+                  "name": "QA"
+                },
+                {
+                  "apiName": "RE",
+                  "label": "Reunion",
+                  "name": "RE"
+                },
+                {
+                  "apiName": "RO",
+                  "label": "Romania",
+                  "name": "RO"
+                },
+                {
+                  "apiName": "RU",
+                  "label": "Russia",
+                  "name": "RU"
+                },
+                {
+                  "apiName": "RW",
+                  "label": "Rwanda",
+                  "name": "RW"
+                },
+                {
+                  "apiName": "BL",
+                  "label": "Saint Barth\u00e9lemy",
+                  "name": "BL"
+                },
+                {
+                  "apiName": "SH",
+                  "label": "Saint Helena, Ascension and Tristan da Cunha",
+                  "name": "SH"
+                },
+                {
+                  "apiName": "KN",
+                  "label": "Saint Kitts & Nevis",
+                  "name": "KN"
+                },
+                {
+                  "apiName": "LC",
+                  "label": "Saint Lucia",
+                  "name": "LC"
+                },
+                {
+                  "apiName": "PM",
+                  "label": "Saint Pierre and Miquelon",
+                  "name": "PM"
+                },
+                {
+                  "apiName": "VC",
+                  "label": "Saint Vincent & Grenadines",
+                  "name": "VC"
+                },
+                {
+                  "apiName": "WS",
+                  "label": "Samoa",
+                  "name": "WS"
+                },
+                {
+                  "apiName": "SM",
+                  "label": "San Marino",
+                  "name": "SM"
+                },
+                {
+                  "apiName": "ST",
+                  "label": "Sao Tome and Principe",
+                  "name": "ST"
+                },
+                {
+                  "apiName": "SA",
+                  "label": "Saudi Arabia",
+                  "name": "SA"
+                },
+                {
+                  "apiName": "SN",
+                  "label": "Senegal",
+                  "name": "SN"
+                },
+                {
+                  "apiName": "RS",
+                  "label": "Serbia",
+                  "name": "RS"
+                },
+                {
+                  "apiName": "CS",
+                  "label": "Serbia and Montenegro",
+                  "name": "CS"
+                },
+                {
+                  "apiName": "SC",
+                  "label": "Seychelles",
+                  "name": "SC"
+                },
+                {
+                  "apiName": "SL",
+                  "label": "Sierra Leone",
+                  "name": "SL"
+                },
+                {
+                  "apiName": "SG",
+                  "label": "Singapore",
+                  "name": "SG"
+                },
+                {
+                  "apiName": "SX",
+                  "label": "Sint Maarten",
+                  "name": "SX"
+                },
+                {
+                  "apiName": "MF",
+                  "label": "Sint Maarten (French part)",
+                  "name": "MF"
+                },
+                {
+                  "apiName": "SK",
+                  "label": "Slovak Republic",
+                  "name": "SK"
+                },
+                {
+                  "apiName": "SI",
+                  "label": "Slovenia",
+                  "name": "SI"
+                },
+                {
+                  "apiName": "SB",
+                  "label": "Solomon Islands",
+                  "name": "SB"
+                },
+                {
+                  "apiName": "SO",
+                  "label": "Somalia",
+                  "name": "SO"
+                },
+                {
+                  "apiName": "ZA",
+                  "label": "South Africa",
+                  "name": "ZA"
+                },
+                {
+                  "apiName": "GS",
+                  "label": "South Georgia and the South Sandwich Islands",
+                  "name": "GS"
+                },
+                {
+                  "apiName": "SS",
+                  "label": "South Sudan",
+                  "name": "SS"
+                },
+                {
+                  "apiName": "ES",
+                  "label": "Spain",
+                  "name": "ES"
+                },
+                {
+                  "apiName": "LK",
+                  "label": "Sri Lanka",
+                  "name": "LK"
+                },
+                {
+                  "apiName": "SD",
+                  "label": "Sudan",
+                  "name": "SD"
+                },
+                {
+                  "apiName": "SR",
+                  "label": "Suriname",
+                  "name": "SR"
+                },
+                {
+                  "apiName": "SJ",
+                  "label": "Svalbard and Jan Mayen",
+                  "name": "SJ"
+                },
+                {
+                  "apiName": "SZ",
+                  "label": "Swaziland",
+                  "name": "SZ"
+                },
+                {
+                  "apiName": "SE",
+                  "label": "Sweden",
+                  "name": "SE"
+                },
+                {
+                  "apiName": "CH",
+                  "label": "Switzerland",
+                  "name": "CH"
+                },
+                {
+                  "apiName": "SY",
+                  "label": "Syrian Arab Republic",
+                  "name": "SY"
+                },
+                {
+                  "apiName": "TW",
+                  "label": "Taiwan",
+                  "name": "TW"
+                },
+                {
+                  "apiName": "TJ",
+                  "label": "Tajikistan",
+                  "name": "TJ"
+                },
+                {
+                  "apiName": "TZ",
+                  "label": "Tanzania",
+                  "name": "TZ"
+                },
+                {
+                  "apiName": "TH",
+                  "label": "Thailand",
+                  "name": "TH"
+                },
+                {
+                  "apiName": "TL",
+                  "label": "Timor-Leste",
+                  "name": "TL"
+                },
+                {
+                  "apiName": "TG",
+                  "label": "Togo",
+                  "name": "TG"
+                },
+                {
+                  "apiName": "TK",
+                  "label": "Tokelau",
+                  "name": "TK"
+                },
+                {
+                  "apiName": "TO",
+                  "label": "Tonga",
+                  "name": "TO"
+                },
+                {
+                  "apiName": "TT",
+                  "label": "Trinidad & Tobago",
+                  "name": "TT"
+                },
+                {
+                  "apiName": "TN",
+                  "label": "Tunisia",
+                  "name": "TN"
+                },
+                {
+                  "apiName": "TR",
+                  "label": "Turkey",
+                  "name": "TR"
+                },
+                {
+                  "apiName": "TM",
+                  "label": "Turkmenistan",
+                  "name": "TM"
+                },
+                {
+                  "apiName": "TC",
+                  "label": "Turks and Caicos Islands",
+                  "name": "TC"
+                },
+                {
+                  "apiName": "TV",
+                  "label": "Tuvalu",
+                  "name": "TV"
+                },
+                {
+                  "apiName": "UG",
+                  "label": "Uganda",
+                  "name": "UG"
+                },
+                {
+                  "apiName": "UA",
+                  "label": "Ukraine",
+                  "name": "UA"
+                },
+                {
+                  "apiName": "AE",
+                  "label": "United Arab Emirates",
+                  "name": "AE"
+                },
+                {
+                  "apiName": "GB",
+                  "label": "United Kingdom",
+                  "name": "GB"
+                },
+                {
+                  "apiName": "US",
+                  "label": "United States",
+                  "name": "US"
+                },
+                {
+                  "apiName": "UM",
+                  "label": "United States Minor Outlying Islands",
+                  "name": "UM"
+                },
+                {
+                  "apiName": "UY",
+                  "label": "Uruguay",
+                  "name": "UY"
+                },
+                {
+                  "apiName": "VI",
+                  "label": "US Virgin Islands",
+                  "name": "VI"
+                },
+                {
+                  "apiName": "UZ",
+                  "label": "Uzbekistan",
+                  "name": "UZ"
+                },
+                {
+                  "apiName": "VU",
+                  "label": "Vanuatu",
+                  "name": "VU"
+                },
+                {
+                  "apiName": "VT",
+                  "label": "Vatican City State",
+                  "name": "VT"
+                },
+                {
+                  "apiName": "VE",
+                  "label": "Venezuela",
+                  "name": "VE"
+                },
+                {
+                  "apiName": "VN",
+                  "label": "Vietnam",
+                  "name": "VN"
+                },
+                {
+                  "apiName": "WF",
+                  "label": "Wallis and Futuna",
+                  "name": "WF"
+                },
+                {
+                  "apiName": "EH",
+                  "label": "Western Sahara",
+                  "name": "EH"
+                },
+                {
+                  "apiName": "YE",
+                  "label": "Yemen",
+                  "name": "YE"
+                },
+                {
+                  "apiName": "YU",
+                  "label": "Yugoslavia",
+                  "name": "YU"
+                },
+                {
+                  "apiName": "ZM",
+                  "label": "Zambia",
+                  "name": "ZM"
+                },
+                {
+                  "apiName": "ZW",
+                  "label": "Zimbabwe",
+                  "name": "ZW"
+                }
+              ],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Account.BillingCountryCode",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Installation Country",
+              "uniqueCountable": true
+            },
+            "Case.Esc_Controlled_Support_Country__c": {
+              "dataType": "string",
+              "entityColumnName": "Case.Esc_Controlled_Support_Country__c",
+              "fieldInfo": {
+                "entityName": "Case",
+                "fieldName": "Esc_Controlled_Support_Country__c"
+              },
+              "filterValues": [],
+              "filterable": true,
+              "fullyQualifiedName": "Case.Esc_Controlled_Support_Country__c",
+              "inactiveFilterValues": [],
+              "isLookup": false,
+              "label": "Controlled Support Country",
+              "uniqueCountable": true
+            }
+          },
+          "groupingColumnInfo": {}
+        },
+        "reportMetadata": {
+          "aggregates": [
+            "s!IS_VIOLATED",
+            "RowCount"
+          ],
+          "chart": null,
+          "crossFilters": [],
+          "currency": "USD",
+          "dashboardSetting": null,
+          "description": null,
+          "detailColumns": [
+            "CASE_NUMBER",
+            "Case.Product_Name__c",
+            "STATUS",
+            "PRIORITY",
+            "ORIGIN",
+            "SUBJECT",
+            "CREATED_DATE",
+            "MT.NAME",
+            "CM.TARGET_DATE",
+            "CM.COMPLETION_DATE",
+            "IS_VIOLATED",
+            "Case.DSE_Enabled__c",
+            "OWNER",
+            "ACCOUNT.COUNTRY_CODE",
+            "Case.Esc_Controlled_Support_Country__c"
+          ],
+          "developerName": "GC_TER_report_for_Avamar_IDPA_NW_VXR",
+          "division": null,
+          "folderId": "00l2R000001JKurQAG",
+          "groupingsAcross": [],
+          "groupingsDown": [],
+          "hasDetailRows": true,
+          "hasRecordCount": true,
+          "historicalSnapshotDates": [],
+          "id": "00ODo000001xbQoMAI",
+          "name": "GC TER report for Avamar/IDPA/NW/VXR",
+          "paletteColors": [
+            "#2976ca",
+            "#1f5da1",
+            "#16457a",
+            "#0d2f55",
+            "#05182f",
+            "#87aef7",
+            "#4794f5"
+          ],
+          "presentationOptions": {
+            "hasStackedSummaries": true
+          },
+          "reportBooleanFilter": "1 AND 2 AND 3 AND 4 AND 5",
+          "reportFilters": [
+            {
+              "column": "MT.NAME",
+              "filterType": "fieldValue",
+              "isRunPageEditable": true,
+              "operator": "equals",
+              "value": "timely engagement rate"
+            },
+            {
+              "column": "CM.COMPLETION_DATE",
+              "filterType": "fieldValue",
+              "isRunPageEditable": true,
+              "operator": "equals",
+              "value": ""
+            },
+            {
+              "column": "STATUS",
+              "filterType": "fieldValue",
+              "isRunPageEditable": true,
+              "operator": "notEqual",
+              "value": "Completed,Closed,Rejected,Cancelled"
+            },
+            {
+              "column": "OWNER",
+              "filterType": "fieldValue",
+              "isRunPageEditable": true,
+              "operator": "equals",
+              "value": "AP.DB.HES.DPD.ZH.BLND.NWR,AP.DB.HES.ZH.BLND.AVAMR,AP.DB.TSB.ENT.OM.ZH.BLND.VXR,AP.DB.HES.ZH.BLND.PUSH.VXR"
+            },
+            {
+              "column": "Case.Product_Family__c",
+              "filterType": "fieldValue",
+              "isRunPageEditable": true,
+              "operator": "contains",
+              "value": ""
+            }
+          ],
+          "reportFormat": "TABULAR",
+          "reportType": {
+            "label": "Cases with Milestones",
+            "type": "CaseMilestone"
+          },
+          "scope": "queue",
+          "showGrandTotal": true,
+          "showSubtotals": true,
+          "sortBy": [
+            {
+              "sortColumn": "CM.TARGET_DATE",
+              "sortOrder": "Asc"
+            }
+          ],
+          "standardDateFilter": {
+            "column": "CREATED_DATEONLY",
+            "durationValue": "CUSTOM",
+            "endDate": null,
+            "startDate": "2021-01-01"
+          },
+          "standardFilters": [
+            {
+              "name": "units",
+              "value": "m"
+            }
+          ],
+          "supportsRoleHierarchy": false,
+          "userOrHierarchyFilterId": null
+        }
+      },
+      "error": [],
+      "storable": true
+    }
+  ],
+  "context": {
+    "mode": "PROD",
+    "app": "one:one",
+    "pathPrefix": "",
+    "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
+    "mlr": 1,
+    "uad": 1,
+    "coos": 1,
+    "loaded": {
+      "APPLICATION@markup://one:one": "4439_g9ZrVobPo7tE03kPre_g0w"
+    },
+    "globalValueProviders": [
+      {
+        "type": "$Global",
+        "values": {
+          "eswConfigDeveloperName": {
+            "writable": true,
+            "defaultValue": ""
+          },
+          "isVoiceOver": {
+            "writable": true,
+            "defaultValue": false
+          },
+          "setupAppContextId": {
+            "writable": true,
+            "defaultValue": ""
+          },
+          "density": {
+            "writable": true,
+            "value": "VIEW_TWO"
+          },
+          "srcdoc": {
+            "writable": false,
+            "value": true
+          },
+          "appContextId": {
+            "writable": true,
+            "value": "06m0b0000004LbkAAE"
+          },
+          "dynamicTypeSize": {
+            "writable": true,
+            "defaultValue": ""
+          }
+        }
+      }
+    ],
+    "enableAccessChecks": true,
+    "dns": "c",
+    "ls": 1,
+    "lairn": [],
+    "laerc": [],
+    "lav": "68",
+    "csp": 1,
+    "lgef": [
+      "com.salesforce.locker.enableImmediateGlobalObjectPatching",
+      "com.salesforce.locker.enableTrustedTypesScript",
+      "com.salesforce.locker.walkRangeProtoChainForMethods",
+      "com.salesforce.locker.changesSince.258",
+      "com.salesforce.locker.changesSince.256",
+      "com.salesforce.locker.enabledChangesSince.256",
+      "com.salesforce.locker.temporaryGate",
+      "com.salesforce.locker.changesSince.262",
+      "com.salesforce.locker.enableSfdcLiveObject"
+    ],
+    "cpf": 4,
+    "mna": {
+      "lightning": "interop"
+    },
+    "arse": 1,
+    "acaf": 1,
+    "icld": 1,
+    "ccv": "61383878",
+    "services": [
+      "markup://force:initServiceSfdc",
+      "markup://lightning:configProvider",
+      "markup://force:salesforceScopedModuleResolver",
+      "markup://force:ldsEngineCreator",
+      "markup://instrumentation:locatorService",
+      "markup://force:lwcReportingService",
+      "markup://force:lwcScopedModuleResolver"
+    ]
+  },
+  "perfSummary": {
+    "version": "core",
+    "request": 3435,
+    "actions": {
+      "4524;a": {
+        "total": 3226,
+        "db": 80
+      }
+    },
+    "actionsTotal": 3226,
+    "overhead": 0
+  }
+}
