@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-15T06:40:52.332838",
+  "timestamp": "2026-12-16T06:06:52.020766",
   "total_cases": 1,
   "cases": [
     {
-      "case_number": "235349848",
-      "product_name": "NetWorker",
+      "case_number": "235393961",
+      "product_name": "PowerProtect DP4400",
       "status": "In Progress",
       "priority": "Medium",
       "origin": "Phone",
-      "subject": "[Chinese Support Only]backup Space 98%",
-      "created_date": "2026-12-14T10:58:15Z",
+      "subject": "[CN only] Restore issue | zoom",
+      "created_date": "2026-12-15T07:41:39Z",
       "milestone_name": "Timely Engagement Rate",
-      "ter_target_time": "2026-12-15T04:00:16Z",
+      "ter_target_time": "2026-12-16T02:41:41Z",
       "completion_date": null,
       "is_violated": false,
       "dse_enabled": false,
-      "owner": "AP.DB.HES.DPD.ZH.BLND.NWR",
+      "owner": "AP.DB.HES.ZH.BLND.AVAMR",
       "country_code": "China",
       "support_country": "Unrestricted",
       "filter_reason": [

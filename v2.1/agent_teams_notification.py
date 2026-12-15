@@ -16,8 +16,8 @@ class TeamsNotificationAgent:
         # Product mapping based on queue names
         self.product_mapping = {
             'nwr': ['NWR', 'NetWorker'],
-            'avamar': ['AVAMAR', 'Avamar'],
-            'vxr': ['VXR']
+            'avamar': ['AVAMAR', 'AVAMR', 'Avamar'],
+            'vxr': ['VXR', 'VxRail']  # 添加VxRail
         }
 
     def notify(self, new_cases):
@@ -85,12 +85,16 @@ class TeamsNotificationAgent:
 
     def _get_webhook_url(self, product):
         """Get webhook URL for a product"""
-        # For testing, if test webhook is configured, route all to test
+        # First, check if product-specific webhook is configured
+        if self.webhooks.get(product):
+            return self.webhooks[product]
+        
+        # Otherwise, if test webhook is configured, use it as fallback
         if self.webhooks.get('test'):
             return self.webhooks['test']
-
-        # Otherwise, use product-specific webhook
-        return self.webhooks.get(product, '')
+        
+        # No webhook configured
+        return ''
 
     def _detect_product(self, case):
         """Detect product from queue or product name"""

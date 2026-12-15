@@ -18,14 +18,28 @@ class CaseTrackerAgent:
         if os.path.exists(self.known_cases_file):
             with open(self.known_cases_file, 'r') as f:
                 data = json.load(f)
-                return set(data.get('known_case_numbers', []))
-        return set()
+                # Check if using new format (with 'known_cases' array)
+                if 'known_cases' in data:
+                    # New format: list of {case_number, first_detected}
+                    return {item['case_number']: item['first_detected'] for item in data['known_cases']}
+                else:
+                    # Old format: simple array of case numbers
+                    # Migrate to new format with current timestamp
+                    old_numbers = data.get('known_case_numbers', [])
+                    return {num: datetime.now().isoformat() for num in old_numbers}
+        return {}
 
     def _save_known_cases(self):
         """Save known cases to file"""
+        # Convert dict to list format
+        known_cases_list = [
+            {'case_number': case_num, 'first_detected': first_time}
+            for case_num, first_time in self.known_cases.items()
+        ]
+        
         with open(self.known_cases_file, 'w') as f:
             json.dump({
-                'known_case_numbers': list(self.known_cases),
+                'known_cases': known_cases_list,
                 'last_updated': datetime.now().isoformat()
             }, f, indent=2)
 
@@ -39,11 +53,15 @@ class CaseTrackerAgent:
         current_case_numbers = {case['case_number'] for case in current_cases}
 
         # Find new cases
-        new_case_numbers = current_case_numbers - self.known_cases
+        new_case_numbers = current_case_numbers - set(self.known_cases.keys())
         new_cases = [case for case in current_cases if case['case_number'] in new_case_numbers]
 
-        # Update known cases
-        self.known_cases.update(current_case_numbers)
+        # Update known cases with first detected time for new cases
+        now = datetime.now().isoformat()
+        for case_num in current_case_numbers:
+            if case_num not in self.known_cases:
+                self.known_cases[case_num] = now
+
         self._save_known_cases()
 
         print(f"[{datetime.now().isoformat()}] Case Tracker: Found {len(new_cases)} new cases")
@@ -70,3 +88,8 @@ if __name__ == "__main__":
     print(f"New cases: {len(new_cases)}")
     for case in new_cases:
         print(f"  - {case['case_number']}: {case['subject']}")
+
+    # Show known cases with timestamps
+    print(f"\nKnown cases with first detected times:")
+    for case_num, first_time in agent.known_cases.items():
+        print(f"  - {case_num}: {first_time}")
