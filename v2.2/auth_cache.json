@@ -1,0 +1,20 @@
+{
+  "aura_token": "eyJub25jZSI6Im1OZ1lDWnIyaUVRbk1pOUdVcFB5YkNzcWlWZHNIY0JEY25CV0Jic2NqYlVcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRERvMDAwMDAwR3lYWVwiLFwidlwiOlwiMDJHRG8wMDAwMDAwWXFYXCIsXCJhXCI6XCJjYWltYW5zaWduZXJcIn0iLCJjcml0IjpbImlhdCJdLCJpYXQiOjE3OTczODQ2ODg4MzYsImV4cCI6MH0=..G2Nwu9ChPv2-9YuQnmS4GRTuv7Isrq22Vc883bsJbeM=",
+  "aura_context": {
+    "mode": "PROD",
+    "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
+    "app": "one:one",
+    "loaded": {
+      "APPLICATION@markup://one:one": "4442_jBIsYr06YDLAIxOhdYbGVA"
+    },
+    "dn": [],
+    "globals": {
+      "density": "VIEW_TWO",
+      "srcdoc": true,
+      "appContextId": "06m0b0000004LbkAAE"
+    },
+    "uad": true
+  },
+  "updated_at": "2026-12-16T09:31:39.148295",
+  "cookie": "useStandbyUrl=1; LSKey-CoveoV2$coveo_visitorId=2432494a-aa97-47b1-80a7-fc9e7893c20d; t=!0vaFlJER5UsrfIGrfKp9YI2pARkJi5YS8O/yCf8GE+6HiX+CvWWacnC3MzF+OXsuC3USJWIP3jamDQ==; BAYEUX_BROWSER=a138n7dqt3uxymz9mxnyk44tvug; CookieConsentPolicy=0:1; LSKey-c$CookieConsentPolicy=0:1; BrowserId=n7vIxfgdEfGZUpW_YA1zBA; inst=APP_Do; sid_Client=o000005khv0b000000GaMp; clientSrc=143.166.92.19; 79eb100099b9a8bf=3:false:.lightning.force.com; flexipageLMTCase_Record_Page_Two_Column=1796050203000; sid=00D0b000000GaMp!AQIAQNLRZR06y46qgs976IGODECKwnvcfXxhfN8b6A2MgpqkS2TcyhDZpbCWmj9m8NGYr_Nqedn4d4WhTgTX7qJlBIkf2_tZ; sfdc-stream=!rJTaemtEdn0RGtE9ZPcrfj153zVKTPBWp2EGIznXqtYztbyVJuQ+gUhJQxt2xk8rV9iDSPqjoCzaU9E=; sfdc-aura=!+EBOodWgO83ERoD+3kbocx7sAmTSn81Mvo4Rwpxv9RCij925H2DMzRurG18NnzfcKfswHW0WZh4B7yw="
+}

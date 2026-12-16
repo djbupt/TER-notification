@@ -1,0 +1,25 @@
+{
+  "known_cases": [
+    {
+      "case_number": "235349848",
+      "first_detected": "2026-12-16T06:38:20.660641"
+    },
+    {
+      "case_number": "235273737",
+      "first_detected": "2026-12-16T06:38:20.660673"
+    },
+    {
+      "case_number": "235380103",
+      "first_detected": "2026-12-16T06:38:20.660675"
+    },
+    {
+      "case_number": "235393961",
+      "first_detected": "2026-12-16T06:38:22.544119"
+    },
+    {
+      "case_number": "235436935",
+      "first_detected": "2026-12-16T09:50:09.140212"
+    }
+  ],
+  "last_updated": "2026-12-16T09:50:09.141659"
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-16T09:50:09.127361",
+  "total_cases": 1,
+  "cases": [
+    {
+      "case_number": "235436935",
+      "product_name": "NetWorker",
+      "status": "Not Assigned",
+      "priority": "High",
+      "origin": "Web",
+      "subject": "networker: 19.14.0.1 NRE show unable to connect to server Request China support",
+      "created_date": "2026-12-16T01:39:43Z",
+      "milestone_name": "Timely Engagement Rate",
+      "ter_target_time": "2026-12-16T04:40:05Z",
+      "completion_date": null,
+      "is_violated": false,
+      "dse_enabled": false,
+      "owner": "AP.DB.HES.DPD.ZH.BLND.NWR",
+      "country_code": "Taiwan",
+      "support_country": "Unrestricted",
+      "filter_reason": [
+        "China queue"
+      ]
+    }
+  ]
+}
