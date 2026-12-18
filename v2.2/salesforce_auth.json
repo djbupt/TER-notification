@@ -1,0 +1,20 @@
+{
+  "cookie": "CookieConsentPolicy=0:1; LSKey-c$CookieConsentPolicy=0:1; BrowserId=wjUXot5dEfGyWD-MmrhmGQ; inst=APP_Do; sid_Client=o000005khv0b000000GaMp; clientSrc=143.166.92.19; lastActivePage=1796861102786; 79eb100099b9a8bf=3:false:.lightning.force.com; flexipageLMTCase_Record_Page_Two_Column=1796050203000; flexipageLMTflexipage__default_rec_L=1796946851157; sid=00D0b000000GaMp!AQIAQLwBGaTlrgfDVf2oEtSZWDWqhItMABkM1I7gGah8qQLb2RgDiK9hoYHbnN7zuA35hsk1gyZreGomDpOJbs0jxA66ZYHY; sfdc-stream=!SJFa+R9CzC2yUEMCg1K0JG31GQfxr4J3BMEJsZIhC4pIf6jf9LhprtjIZjvFJwMCUxK94lbDknUVcuw=; sfdc-aura=!YCcxq3if7GPEzoZsOHQ/ch3xE/83SevYKiY3Qc8vjtcaRodxeYPEv6h6GXUIhndrcExhiCA2lPvlNw==",
+  "aura_token": "eyJub25jZSI6ImFkaVVHS0pJQmIxZGJmS3MxaGRQcHoxb09Uc2lkRHMyMWZIZjBNb1V2Mm9cdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRERvMDAwMDAwR3lYWVwiLFwidlwiOlwiMDJHRG8wMDAwMDAwWXFYXCIsXCJhXCI6XCJjYWltYW5zaWduZXJcIn0iLCJjcml0IjpbImlhdCJdLCJpYXQiOjE3OTcyODcwNDk2MzYsImV4cCI6MH0=..azLmUTLa-9Cr9UHBtWyz9kDkCSMecYWSAe-mYFass0g=",
+  "aura_context": {
+    "mode": "PROD",
+    "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
+    "app": "one:one",
+    "loaded": {
+      "APPLICATION@markup://one:one": "4442_jBIsYr06YDLAIxOhdYbGVA"
+    },
+    "dn": [],
+    "globals": {
+      "density": "VIEW_TWO",
+      "srcdoc": true,
+      "appContextId": "06m0b0000004LbkAAE"
+    },
+    "uad": true
+  },
+  "updated_at": "2024-12-15T06:23:00"
+}

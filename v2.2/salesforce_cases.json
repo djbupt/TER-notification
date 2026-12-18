@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-12-18T10:51:30.802749",
+  "total_cases": 2,
+  "cases": [
+    {
+      "case_number": "235548933",
+      "product_name": "NetWorker",
+      "status": "In Progress",
+      "priority": "High",
+      "origin": "Phone",
+      "subject": "[Chinese Support Only] need ova package",
+      "created_date": "2026-12-18T01:28:36Z",
+      "milestone_name": "Timely Engagement Rate",
+      "ter_target_time": "2026-12-18 12:28:37",
+      "completion_date": null,
+      "is_violated": false,
+      "dse_enabled": false,
+      "owner": "AP.DB.HES.DPD.ZH.BLND.NWR",
+      "country_code": "China",
+      "support_country": "Unrestricted",
+      "filter_reason": [
+        "China queue",
+        "China keyword in title"
+      ]
+    },
+    {
+      "case_number": "235550672",
+      "product_name": "Avamar Virtual Edition",
+      "status": "In Progress",
+      "priority": "High",
+      "origin": "Phone",
+      "subject": "[Chinese support only]Multiple VMs failed to back up",
+      "created_date": "2026-12-18T02:33:39Z",
+      "milestone_name": "Timely Engagement Rate",
+      "ter_target_time": "2026-12-18 13:33:40",
+      "completion_date": null,
+      "is_violated": false,
+      "dse_enabled": false,
+      "owner": "AP.DB.HES.ZH.BLND.AVAMR",
+      "country_code": "China",
+      "support_country": "Unrestricted",
+      "filter_reason": [
+        "China queue",
+        "China keyword in title"
+      ]
+    }
+  ]
+}

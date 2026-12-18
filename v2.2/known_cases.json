@@ -1,0 +1,89 @@
+{
+  "known_cases": [
+    {
+      "case_number": "235349848",
+      "first_detected": "2026-12-16T06:38:20.660641"
+    },
+    {
+      "case_number": "235273737",
+      "first_detected": "2026-12-16T06:38:20.660673"
+    },
+    {
+      "case_number": "235380103",
+      "first_detected": "2026-12-16T06:38:20.660675"
+    },
+    {
+      "case_number": "235393961",
+      "first_detected": "2026-12-16T06:38:22.544119"
+    },
+    {
+      "case_number": "235436935",
+      "first_detected": "2026-12-16T09:50:09.140212"
+    },
+    {
+      "case_number": "235446425",
+      "first_detected": "2026-12-16T14:54:55.582392"
+    },
+    {
+      "case_number": "235447109",
+      "first_detected": "2026-12-16T15:05:25.669232"
+    },
+    {
+      "case_number": "235448946",
+      "first_detected": "2026-12-16T18:48:49.530516"
+    },
+    {
+      "case_number": "235475595",
+      "first_detected": "2026-12-17T00:47:15.190998"
+    },
+    {
+      "case_number": "235493052",
+      "first_detected": "2026-12-17T09:42:25.642507"
+    },
+    {
+      "case_number": "235495163",
+      "first_detected": "2026-12-17T10:50:06.661856"
+    },
+    {
+      "case_number": "235495237",
+      "first_detected": "2026-12-17T10:55:28.990845"
+    },
+    {
+      "case_number": "235502871",
+      "first_detected": "2026-12-17T14:46:16.077585"
+    },
+    {
+      "case_number": "235503137",
+      "first_detected": "2026-12-17T14:51:24.182985"
+    },
+    {
+      "case_number": "235504647",
+      "first_detected": "2026-12-17T15:21:39.142636"
+    },
+    {
+      "case_number": "235507498",
+      "first_detected": "2026-12-17T16:22:58.686868"
+    },
+    {
+      "case_number": "235510290",
+      "first_detected": "2026-12-17T17:18:21.909923"
+    },
+    {
+      "case_number": "235547156",
+      "first_detected": "2026-12-18T08:09:29.563079"
+    },
+    {
+      "case_number": "235548933",
+      "first_detected": "2026-12-18T09:30:13.613535"
+    },
+    {
+      "case_number": "235550669",
+      "first_detected": "2026-12-18T10:35:45.784861"
+    },
+    {
+      "case_number": "235550672",
+      "first_detected": "2026-12-18T10:35:45.784861"
+    }
+  ],
+  "last_updated": "2026-12-18T10:51:30.805348"
+}
